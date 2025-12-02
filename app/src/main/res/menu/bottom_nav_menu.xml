@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_home_black_24dp"
+        android:title="@string/title_home" />
+
+    <item
+        android:id="@+id/navigation_stock_marketplace"
+        android:icon="@drawable/stocks"
+        android:title="@string/title_stocks" />
+
+    <item
+        android:id="@+id/navigation_finance_overview"
+        android:icon="@drawable/funds"
+        android:title="@string/title_overview" />
+    <item
+        android:id="@+id/navigation_active_order"
+        android:icon="@drawable/cart"
+        android:title="@string/title_Active_orders" />
+    <item
+        android:id="@+id/navigation_order_history"
+        android:icon="@drawable/view_report"
+        android:title="@string/title_order_history" />
+
+</menu>

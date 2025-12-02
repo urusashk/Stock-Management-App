@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Outer layer: Gradient border -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.5"
+                android:centerY="0.5"
+                android:gradientRadius="300%"
+                android:startColor="#FFFFFF"
+                android:endColor="#C9A2D8"
+                android:centerColor="#FFFFFF"/>
+            <corners android:radius="12dp"/>
+        </shape>
+    </item>
+
+    <!-- Inner layer: White background with padding to reveal gradient effect -->
+    <item android:left="20dp" android:right="20dp" android:top="100dp" android:bottom="10dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF"/>
+            <corners android:radius="10dp"/>
+        </shape>
+    </item>
+
+</layer-list>

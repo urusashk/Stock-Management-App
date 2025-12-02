@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardElevation="4dp"
+    app:cardCornerRadius="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:background="@drawable/button_gradient">
+
+        <!-- Stock Name -->
+        <TextView
+            android:id="@+id/tv_stock_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Stock Name"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="@android:color/black"/>
+
+        <!-- Order Type & Status -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="5dp">
+
+            <TextView
+                android:id="@+id/tv_order_type"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="BUY"
+                android:textSize="14sp"
+                android:textColor="@android:color/white"
+                android:background="@android:color/holo_green_dark"
+                android:padding="4dp"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/tv_order_mode"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="INTRADAY"
+                android:textSize="14sp"
+                android:textColor="@android:color/white"
+                android:background="@android:color/darker_gray"
+                android:padding="4dp"
+                android:gravity="center"
+                android:layout_marginStart="4dp"/>
+
+            <TextView
+                android:id="@+id/tv_nfo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="NFO"
+                android:textSize="14sp"
+                android:textColor="@android:color/white"
+                android:background="@android:color/darker_gray"
+                android:padding="4dp"
+                android:gravity="center"
+                android:layout_marginStart="4dp"/>
+        </LinearLayout>
+
+        <!-- Executed Price & LTP -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="5dp">
+
+            <TextView
+                android:id="@+id/tv_executed_price"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="₹0.00"
+                android:textSize="14sp"
+                android:textColor="@android:color/black"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tv_ltp"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="₹10.80 (-85.46%)"
+                android:textSize="14sp"
+                android:textColor="@android:color/holo_red_dark"
+                android:gravity="end"/>
+        </LinearLayout>
+
+        <!-- Lot Size & Status -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="5dp">
+
+            <TextView
+                android:id="@+id/tv_lot_size"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:text="0/14 Lots (1 Lot = 50)"
+                android:textSize="14sp"
+                android:textColor="@android:color/darker_gray"/>
+
+            <TextView
+                android:id="@+id/tv_order_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="REJECTED"
+                android:textSize="14sp"
+                android:textColor="@android:color/holo_red_dark"
+                android:padding="4dp"
+                android:gravity="center"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

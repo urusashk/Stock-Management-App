@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">StockManagementApp</string>
+    <string name="title_home">Home</string>
+    <string name="title_stocks">Stocks</string>
+    <string name="title_Active_orders">Order</string>
+    <string name="title_order_history">History</string>
+    <string name="title_overview">Finance</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>
